@@ -1,7 +1,10 @@
 import pytest
 
 from mediatheque.documents import Document, Livre, DVD
+from mediatheque.adherent import Adherent
 
+
+############## Tests Document / Livre / DVD ##############
 
 def test_document_est_abstrait():
     with pytest.raises(TypeError):
@@ -84,3 +87,21 @@ def test_titre_et_code_sont_accessibles():
 
     assert livre.titre == "L'Aventure ambiguë"
     assert livre.code == "L001"
+
+############## Tests Adherent ##############
+
+def test_adherent_sans_emprunt():
+    adherent = Adherent("Awa Diop", "A001")
+
+    assert adherent.nom == "Awa Diop"
+    assert adherent.numero == "A001"
+    assert len(adherent) == 0
+
+
+def test_len_adherent_compte_les_emprunts():
+    adherent = Adherent("Awa Diop", "A001")
+
+    adherent.emprunts.append("L001")
+    adherent.emprunts.append("D001")
+
+    assert len(adherent) == 2
