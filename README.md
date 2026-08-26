@@ -65,8 +65,6 @@ python -m pytest -q
 
 Les tests vérifient les différentes fonctionnalités du projet.
 
-## Auteur
-
 ## Auteurs
 
 - Mamadou Saidou Keita
