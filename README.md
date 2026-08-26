@@ -67,4 +67,7 @@ Les tests vérifient les différentes fonctionnalités du projet.
 
 ## Auteur
 
-Mamadou Saidou Keita
+## Auteurs
+
+- Mamadou Saidou Keita
+- Serigne Saliou Mbacké
